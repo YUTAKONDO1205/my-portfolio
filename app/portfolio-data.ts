@@ -115,8 +115,8 @@ export const platformLinks: readonly PlatformLink[] = [
       "研究の途中経過も含めて公開しています。組み込み、機械学習、API、実験用スクリプトを掲載しています。",
   },
   {
-    href: "https://elchika.com/user/kd_yuta/?page=0",
-    label: "Elchika",
+    href: "https://protopedia.net/prototyper/kd_yuta",
+    label: "ProtoPedia",
     description: "作品ごとの解説記事",
     detail:
       "課題、構成、評価、今後の予定を、作品ごとに記載しています。",
@@ -257,8 +257,8 @@ export const researchProjects: readonly ResearchProject[] = [
         label: "測定・解析データ（research/）",
       },
       {
-        href: "https://elchika.com/article/663a49cf-c895-44d7-a989-6e45e7d92056/",
-        label: "Elchika 記事",
+        href: "https://protopedia.net/prototype/10823",
+        label: "ProtoPedia 記事",
       },
     ],
     sections: [
@@ -317,8 +317,8 @@ export const researchProjects: readonly ResearchProject[] = [
         label: "GitHub リポジトリ",
       },
       {
-        href: "https://elchika.com/article/7301ab59-0921-4ba7-9935-b9309cf8c59c/",
-        label: "Elchika 記事",
+        href: "https://protopedia.net/prototype/10824",
+        label: "ProtoPedia 記事",
       },
       {
         href: ieejC2025ProgramUrl,
@@ -430,8 +430,8 @@ export const researchProjects: readonly ResearchProject[] = [
         label: "GitHub リポジトリ",
       },
       {
-        href: "https://elchika.com/article/504f286c-413b-47d3-89f9-38920ca5e5c7/",
-        label: "Elchika 記事",
+        href: "https://protopedia.net/prototype/10826",
+        label: "ProtoPedia 記事",
       },
     ],
     sections: [
@@ -641,7 +641,7 @@ export const publicationTimeline: readonly PublicationEntry[] = [
       "カメラ、BLE、エッジ AI、軽量ドローンを組み合わせ、機体側で判断するインフラ点検を試作した作品の解説記事です。",
     tags: ["AI", "BLE", "SPRESENSE", "Edge AI", "Drone"],
     awards: ["2025 年 SPRESENSE 活用コンテスト クレイン電子 BLEアドオンボード特別賞"],
-    href: "https://elchika.com/article/663a49cf-c895-44d7-a989-6e45e7d92056/",
+    href: "https://protopedia.net/prototype/10823",
   },
   {
     id: "publication-pdm-edge",
@@ -652,7 +652,7 @@ export const publicationTimeline: readonly PublicationEntry[] = [
       "加速度と音響の信号を FFT で特徴量に変換し、軽量に異常の兆候を判定する構成の解説記事です。",
     tags: ["AI", "SPRESENSE", "FFT", "Sensor", "Audio"],
     awards: [],
-    href: "https://elchika.com/article/7301ab59-0921-4ba7-9935-b9309cf8c59c/",
+    href: "https://protopedia.net/prototype/10824",
   },
   {
     id: "publication-vibration",
@@ -666,7 +666,7 @@ export const publicationTimeline: readonly PublicationEntry[] = [
       "2024 年 SPRESENSE 活用コンテスト LoRa活用アイデア賞",
       "2024 年 SPRESENSE 活用コンテスト JBAT Qanat Universe賞",
     ],
-    href: "https://elchika.com/article/ac986cc9-5c24-4778-952d-a3ec8dca25d0/",
+    href: "https://protopedia.net/prototype/10825",
   },
   {
     id: "publication-co2",
@@ -677,7 +677,7 @@ export const publicationTimeline: readonly PublicationEntry[] = [
       "ELTRES とセンシングを組み合わせ、都市部と郊外の CO2 濃度差を可視化した作品の解説記事です。",
     tags: ["ELTRES", "IoT", "MATLAB", "SPRESENSE", "Sensor"],
     awards: ["2024 年 SPRESENSE 活用コンテスト クレスコ ELTRESアドオンボード優秀賞"],
-    href: "https://elchika.com/article/504f286c-413b-47d3-89f9-38920ca5e5c7/",
+    href: "https://protopedia.net/prototype/10826",
   },
 ] as const;
 
@@ -764,7 +764,7 @@ export const recognitions: readonly Recognition[] = [
     organization: "2025 年 SPRESENSE 活用コンテスト",
     note:
       "免許が不要な軽量ドローンと SPRESENSE で、インフラ点検の課題を扱った点が評価されました。",
-    href: "https://elchika.com/promotion/spresense2025/winner/#nav",
+    href: "https://web.archive.org/web/20260811014330/https://elchika.com/promotion/spresense2025/winner/",
   },
   {
     year: "2024",
@@ -773,7 +773,7 @@ export const recognitions: readonly Recognition[] = [
     organization: "2024 年 SPRESENSE 活用コンテスト",
     note:
       "エリアごとの CO2 濃度を地図上に可視化した点が評価されました。",
-    href: "https://elchika.com/promotion/spresense2024/winner/#nav",
+    href: "https://web.archive.org/web/20260812142123/https://elchika.com/promotion/spresense2024/winner/",
   },
   {
     year: "2024",
@@ -782,7 +782,7 @@ export const recognitions: readonly Recognition[] = [
     organization: "2024 年 SPRESENSE 活用コンテスト",
     note:
       "LoRa で設備の振動を遠隔から監視する構成で、両賞を受賞しました。",
-    href: "https://elchika.com/promotion/spresense2024/winner/#nav",
+    href: "https://web.archive.org/web/20260812142123/https://elchika.com/promotion/spresense2024/winner/",
   },
 ] as const;
 
@@ -895,7 +895,7 @@ export const profile: Profile = {
       value: "AWS Certified Solutions Architect – Associate",
     },
     { label: "英語", value: "TOEIC 880" },
-    { label: "アカウント", value: "YUTAKONDO1205（GitHub）、kd_yuta（Elchika、Zenn）" },
+    { label: "アカウント", value: "YUTAKONDO1205（GitHub）、kd_yuta（ProtoPedia、Zenn）" },
   ],
 } as const;
 
@@ -991,25 +991,25 @@ export const awardBadges: readonly AwardBadge[] = [
     year: "2025",
     organization: "SPRESENSE 活用コンテスト",
     award: "クレイン電子 BLEアドオンボード特別賞",
-    href: "https://elchika.com/promotion/spresense2025/winner/#nav",
+    href: "https://web.archive.org/web/20260811014330/https://elchika.com/promotion/spresense2025/winner/",
   },
   {
     year: "2024",
     organization: "SPRESENSE 活用コンテスト",
     award: "クレスコ ELTRESアドオンボード優秀賞",
-    href: "https://elchika.com/promotion/spresense2024/winner/#nav",
+    href: "https://web.archive.org/web/20260812142123/https://elchika.com/promotion/spresense2024/winner/",
   },
   {
     year: "2024",
     organization: "SPRESENSE 活用コンテスト",
     award: "LoRa活用アイデア賞",
-    href: "https://elchika.com/promotion/spresense2024/winner/#nav",
+    href: "https://web.archive.org/web/20260812142123/https://elchika.com/promotion/spresense2024/winner/",
   },
   {
     year: "2024",
     organization: "SPRESENSE 活用コンテスト",
     award: "JBAT Qanat Universe賞",
-    href: "https://elchika.com/promotion/spresense2024/winner/#nav",
+    href: "https://web.archive.org/web/20260812142123/https://elchika.com/promotion/spresense2024/winner/",
   },
 ] as const;
 
