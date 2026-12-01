@@ -17,7 +17,7 @@ const websiteId = `${siteUrl}/#website`;
     Add ORCID / researchmap / Google Scholar here once those profiles exist. */
 const sameAs = [
   "https://github.com/YUTAKONDO1205",
-  "https://elchika.com/user/kd_yuta/?page=0",
+  "https://protopedia.net/prototyper/kd_yuta",
   "https://zenn.dev/kd_yuta",
   "https://cir.nii.ac.jp/crid/2060590834884103040",
 ];
